@@ -1,6 +1,6 @@
 # Diccionario palabras clave 
 KEYWORDS = {
-    "def": "definir",
+    "def" : "definir",
     "int" : "entero",
     "if" : "si",
     "else" : "tons",
@@ -9,4 +9,7 @@ KEYWORDS = {
     "while" : "mientras",
     "for" : "funcion llamada for"
 }
-BUILTINS = {}
+BUILTINS = {
+    "print" : "decir",
+    "return" : "regresar"
+}
