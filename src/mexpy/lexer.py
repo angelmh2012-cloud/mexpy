@@ -12,11 +12,11 @@ import tokenize
 #     #Bro que es esto: javascript o python
 #     for 
 
-def clasify_gnrl(tokens, KEY):
+def clasify_gnrl(tokens, KEYWORDS, BUILTINS):
     resultado = []
     for token in tokens:
         if token.type == tokenize.NAME:
-           resultado.append(token._replace(string=KEY.get(token.string, token.string)))
+           resultado.append(KEYWORDS.get(token.string, BUILTINS.get(token.string, token.string)))
         # elif token.type == tokenize.STRING:
         #     resultado.append(token)
         # elif token.type == tokenize.COMMENT:

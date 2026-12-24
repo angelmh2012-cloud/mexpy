@@ -1,15 +1,21 @@
 # Diccionario palabras clave 
 KEYWORDS = {
-    "def" : "definir",
-    "int" : "entero",
-    "if" : "si",
-    "else" : "tons",
-    "and" : "y la que",
-    "not" : "o no",
-    "while" : "mientras",
-    "for" : "funcion llamada for"
+    "entero":"int",
+    "si":"if",
+    "tons": "else" ,
+    "y":"and" ,
+    "o no" : "not",
+    "mientras" :"while" ,
+   "por": "for"  
 }
 BUILTINS = {
-    "print" : "decir",
-    "return" : "regresar"
+    "decir" : "print",
+   "regresar" :"return",
+    "longitud de":"len",
+    "rango":"range",
+    "definir":"def" 
 }
+
+PROTECTED_EN = {}
+
+# PROTECTED_EN = BUILTINS + keyword.kwlist + keyword.softkwlist
