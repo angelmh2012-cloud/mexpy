@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mexpy"
+version = "0.1.0"
+description = "Transpilador de un lenguaje de programación en español a Python"
+requires-python = ">=3.10"
+
+[project.scripts]
+mexpy = "mexpy.CLI:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mexpy*"]
+namespaces = true
